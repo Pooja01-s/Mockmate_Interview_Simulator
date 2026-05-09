@@ -1,0 +1,31 @@
+question,option_a,option_b,option_c,option_d,answer,category,difficulty
+"If a train travels 60 km/h and covers 180 km, how long does it take?",2 hours,3 hours,4 hours,1.5 hours,B,Quantitative,Easy
+"What is 15% of 240?",36,32,40,38,A,Quantitative,Easy
+"A can do a job in 10 days, B in 15 days. Together?",5 days,6 days,7 days,8 days,B,Quantitative,Medium
+"If 5 workers finish a task in 8 days, how many days for 10 workers?",4 days,3 days,6 days,2 days,A,Quantitative,Easy
+"What comes next: 2, 6, 12, 20, 30, ?",42,40,44,36,A,Logical,Medium
+"Find the odd one out: Apple, Mango, Carrot, Banana",Carrot,Mango,Apple,Banana,A,Verbal,Easy
+"If WATER is coded as XBUFS, what is FIRE coded as?",GJSF,GISF,GKSF,GHSF,A,Coding,Medium
+"A is north of B, C is east of B. What direction is A from C?",North-West,South-East,North-East,South-West,A,Logical,Medium
+"What is the square root of 1764?",42,44,41,43,A,Quantitative,Medium
+"If 6 cats can catch 6 rats in 6 minutes, how many cats to catch 100 rats in 100 minutes?",6,100,60,10,A,Quantitative,Hard
+"What is the next prime number after 29?",31,33,37,35,A,Quantitative,Easy
+"Choose the correct synonym for BENEVOLENT",Kind,Cruel,Lazy,Smart,A,Verbal,Easy
+"A shopkeeper sells at 20% profit. Cost is ₹500. Selling price?",₹600,₹580,₹620,₹650,A,Quantitative,Easy
+"What fraction of a day is 45 minutes?",1/32,1/30,1/28,1/24,A,Quantitative,Medium
+"Book : Library :: Painting : ?",Museum,Gallery,Artist,Canvas,B,Verbal,Easy
+"If the day after tomorrow is Wednesday, what day is today?",Monday,Sunday,Tuesday,Saturday,B,Logical,Easy
+"Find missing: 1, 1, 2, 3, 5, 8, 13, ?",21,18,20,24,A,Logical,Easy
+"A boat travels 10 km upstream in 2 hrs and downstream in 1 hr. Speed of stream?",2.5 km/h,5 km/h,3 km/h,4 km/h,A,Quantitative,Hard
+"Who among these is most senior if A>B, C>A, D<B?",C,A,B,D,A,Logical,Medium
+"Clock shows 3:15. Angle between hands?",7.5°,15°,0°,22.5°,A,Quantitative,Hard
+"Pointing to a man, a woman says his mother is my mother's only daughter. How are they related?",Son,Brother,Nephew,Uncle,A,Verbal,Medium
+"What is 20% of 20% of 500?",20,25,10,50,A,Quantitative,Medium
+"Find the analogy: Doctor : Patient :: Teacher : ?",Student,School,Book,Principal,A,Verbal,Easy
+"Two numbers are in ratio 3:5. Their LCM is 75. Sum?",40,35,45,30,A,Quantitative,Hard
+"If MONDAY is 123456, SUNDAY is ?",7986456,7836456,7834456,7926456,B,Coding,Hard
+"Which word is spelt correctly?",Accommodation,Accomodation,Acommodation,Accomodatoin,A,Verbal,Easy
+"Train 200m long passes a 300m bridge in 25 seconds. Speed?",20 m/s,16 m/s,24 m/s,18 m/s,A,Quantitative,Medium
+"Find odd: 3, 5, 7, 9, 11",9,7,5,11,A,Logical,Easy
+"If all Bloops are Razzies and all Razzies are Lazzies, are Bloops Lazzies?",Yes,No,Maybe,Cannot say,A,Logical,Easy
+"Pipe A fills tank in 10h, B empties in 15h. How long to fill if both open?",30h,25h,20h,35h,A,Quantitative,Hard

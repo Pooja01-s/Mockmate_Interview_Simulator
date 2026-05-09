@@ -1,0 +1,13 @@
+id,question,category,keywords,tips
+H001,Tell me about yourself and your professional journey.,Introduction,"background,experience,skills,passion,career,goal","Keep it under 2 minutes. Focus on professional highlights not personal life."
+H002,Describe a challenging situation at work and how you handled it.,Behavioural,"challenge,problem,solution,team,result,overcome,pressure","Use STAR method: Situation Task Action Result."
+H003,Why do you want to work for our company?,Motivation,"company,values,mission,growth,opportunity,contribute,culture","Research the company beforehand. Be specific about what attracts you."
+H004,Where do you see yourself in 5 years?,Career Goals,"growth,lead,skill,contribute,professional,development,manager","Show ambition aligned with the company's growth trajectory."
+H005,Tell me about a time you worked in a team and faced conflict.,Teamwork,"conflict,resolve,collaborate,communicate,compromise,outcome,team","Focus on resolution not blame. Show empathy and leadership."
+H006,What is your greatest strength and how does it help in your role?,Strengths,"strength,skill,analytical,leadership,communication,result,impact","Give a concrete example demonstrating the strength."
+H007,What is your greatest weakness and what are you doing to improve it?,Self-Awareness,"weakness,improve,learning,self-aware,work,growth,overcome","Be honest but show active steps to improve. Avoid clichés."
+H008,Describe a time you failed and what you learned.,Failure & Learning,"fail,learn,mistake,lesson,improve,adapt,outcome,growth","Own the failure gracefully. Focus on the learning not the failure."
+H009,How do you handle stress and pressure at work?,Stress Management,"stress,deadline,priority,calm,organise,plan,focus,result","Give a concrete coping strategy with an example."
+H010,Describe a situation where you showed leadership.,Leadership,"lead,initiative,team,decision,responsibility,outcome,inspire,goal","Even without a formal title you can show leadership through actions."
+H011,Why are you leaving your current job?,Transition,"growth,opportunity,learn,challenge,role,career,positive,forward","Stay positive. Never badmouth your previous employer."
+H012,Tell me about a time you had to learn something quickly.,Adaptability,"learn,adapt,fast,research,apply,result,skill,deadline","Show curiosity and resourcefulness. Quantify the outcome if possible."
